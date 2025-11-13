@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love — Mudu 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-image: url('mudu_bg.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+
+        /* 🎯 Adjust this line to shift background focus */
+        background-position: 40% center; /* Try 30%, 40%, 50%, etc. until her face is centered */
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+        position: relative;
+    }
+
+    /* Dark overlay for visibility */
+    body::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 0;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+        color: #fff;
+        text-shadow: 0 0 15px #ff4da6, 0 0 25px #ff4da6, 0 0 40px #ff1a8c;
+        animation: glow 2s ease-in-out infinite alternate;
+        margin-bottom: 10px;
+        z-index: 1;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff4da6, 0 0 20px #ff66b2; }
+        to { text-shadow: 0 0 25px #ff1a8c, 0 0 40px #ff4da6; }
+    }
+
+    p {
+        font-size: 1.3rem;
+        max-width: 750px;
+        margin: 20px;
+        line-height: 1.7;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 20px 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(255, 192, 203, 0.4);
+        animation: fadeIn 3s ease;
+        z-index: 1;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(40px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+        position: absolute;
+        bottom: 25px;
+        font-size: 1.1rem;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 10px 20px;
+        border-radius: 20px;
+        opacity: 0.9;
+        z-index: 1;
+    }
+
+    .hearts span {
+        position: absolute;
+        bottom: -10px;
+        font-size: 20px;
+        color: #fff;
+        animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 1; }
+        100% { transform: translateY(-100vh) scale(1.8); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<h1>💖 Happy Birthday My Love — Mudu 💖</h1>
+
+<p>
+    You are the most beautiful part of my world, my reason to smile every single day 💫<br>
+    Your laughter is my favorite song, your happiness is my biggest dream 🌷<br>
+    On this special day, I just want to remind you how deeply you are loved ❤️<br>
+    You deserve every joy, every success, and every little miracle this life can give ✨<br>
+    Happy Birthday, my precious Mudu — you are my heart’s forever celebration 🎂💐
+</p>
+
+<footer>With endless love — Yours Always 💞</footer>
+
+<div class="hearts"></div>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2021/09/20/audio_29d5a9b53b.mp3?filename=happy-birthday-song-2393.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    // Floating heart animation
+    const heartsContainer = document.querySelector('.hearts');
+    function createHeart() {
+        const heart = document.createElement('span');
+        heart.textContent = '❤️';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+        heart.style.animationDuration = 3 + Math.random() * 3 + 's';
+        heartsContainer.appendChild(heart);
+        setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
